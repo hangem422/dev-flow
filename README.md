@@ -74,10 +74,11 @@ Or push to GitHub and install anywhere (the per-environment pattern):
 ## Project setup (optional)
 
 Nothing needs to be copied into your projects — the commands, reviewer, and
-`test-policy` skill all ship with the plugin and load on install. `CLAUDE.md` in this
-repo is documentation of the workflow's philosophy; copy it into a project only if you
-want those notes visible to Claude at the project level. It is not required for the
-commands to work.
+`test-policy` skill all ship with the plugin and load on install. The workflow's
+philosophy is documented in [`docs/PHILOSOPHY.md`](docs/PHILOSOPHY.md) for readers; it
+is reference material, not loaded as context and not required for the commands to work.
+(A `CLAUDE.md` at the plugin root would *not* be loaded on install anyway — that's why
+shipped context lives in the `test-policy` skill instead.)
 
 ## Before you publish
 
