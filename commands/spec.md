@@ -1,5 +1,5 @@
 ---
-description: Interview the user to shape an idea into a committed spec.md under docs/specs/<slug>/. Updates in place if it exists.
+description: Interview the user to shape an idea into a committed spec.md under docs/<slug>/. Updates in place if it exists.
 argument-hint: "[topic or rough idea]"
 ---
 
@@ -11,7 +11,7 @@ stage is **interactive** — ask questions and wait for answers. Don't finish in
 ## Process
 
 1. **Pick a slug.** Derive a short kebab-case slug from the topic and confirm it in one
-   line. **If `docs/specs/<slug>/spec.md` already exists, this is an UPDATE:** read it,
+   line. **If `docs/<slug>/spec.md` already exists, this is an UPDATE:** read it,
    and revise/extend it rather than overwriting — preserve decisions still valid.
 
 2. **Interview.** Ask non-obvious questions across: **Goal** (problem, who, success),
@@ -22,7 +22,7 @@ stage is **interactive** — ask questions and wait for answers. Don't finish in
      independent choices can be decided together, you may group them using the
      AskUserQuestion UI to cut round-trips. Soft cap ~10 questions.
 
-3. **Write/update the spec** at `docs/specs/<slug>/spec.md` — a normal committed file:
+3. **Write/update the spec** at `docs/<slug>/spec.md` — a normal committed file:
    ```
    # <Title>
    Status: draft | complete

@@ -1,5 +1,5 @@
 ---
-description: Run a read-only advisory code review of the current diff via the reviewer subagent. You read the report and decide.
+description: Run a read-only advisory code review of the current diff via the code-reviewer subagent. You read the report and decide.
 argument-hint: "[optional: path or slug to scope the review]"
 ---
 
@@ -13,8 +13,8 @@ not gate.** Nothing auto-loops on its output — you read the report and decide 
 1. Determine scope: by default the current diff (staged + unstaged) against the base
    branch; if the user passed a path or slug, scope to that.
 
-2. **Dispatch the `reviewer` subagent** to review that scope. Pass it the scope and,
-   if present, the relevant `docs/specs/<slug>/` spec and plan so it can judge against
+2. **Dispatch the `code-reviewer` subagent** to review that scope. Pass it the scope and,
+   if present, the relevant `docs/<slug>/` spec and plan so it can judge against
    intent. The reviewer has no write tools — it returns a severity-rated report only.
 
 3. Present the reviewer's report verbatim. Do **not** start editing code in response.

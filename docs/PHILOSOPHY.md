@@ -37,7 +37,7 @@ the single source. The short version, for human reference:
 
 ## Stages (run by hand, one at a time)
 
-1. `/spec`   — interview to a committed `docs/specs/<slug>/spec.md`
+1. `/spec`   — interview to a committed `docs/<slug>/spec.md`
 2. `/plan`   — spec → `plan.md` with a checkbox step list, ending in one self-critique
 3. `/build`  — checks the approval gate, implements the first unchecked step, checks it off
             (`/build fix` repairs a `/check` regression without advancing the plan)
@@ -59,5 +59,5 @@ Never infer "where we are" by reverse-engineering the code — read the checkbox
 - **The reviewer is advisory, not a gate.** It reports; the human decides. No auto-loop.
 - **A spec is authoritative but falsifiable.** If implementation reveals the spec is
   wrong or impossible against the real codebase, stop and report — do not force it.
-- Specs and plans are normal committed Markdown under `docs/specs/<slug>/`. No hidden
+- Specs and plans are normal committed Markdown under `docs/<slug>/`. No hidden
   workspace, no event logs, no state machines.

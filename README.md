@@ -30,11 +30,11 @@ project there is nothing for `/check` to run — that's out of scope by design, 
 
 | Command   | What it does                                                            |
 | --------- | ----------------------------------------------------------------------- |
-| `/spec`   | Interview an idea into a committed `docs/specs/<slug>/spec.md` (updates in place). |
+| `/spec`   | Interview an idea into a committed `docs/<slug>/spec.md` (updates in place). |
 | `/plan`   | Turn the spec into a **checkbox** `plan.md`, ending with one self-critique pass. |
 | `/build`  | Checks the plan's approval gate, then implements the first unchecked step and checks it off. `/build fix` repairs a `/check` regression without advancing the plan. |
 | `/check`  | Deterministic gate: typecheck/lint/test (build opt-in: `/check build`). Failures hand off to `/build fix`. |
-| `/review` | Read-only advisory review via the `reviewer` agent. You read and decide.|
+| `/review` | Read-only advisory review via the `code-reviewer` agent. You read and decide.|
 | `/commit` | Draft a Conventional Commit and commit. Manual; warns on protected branches; never pushes. |
 
 Run them by hand, one at a time. There is deliberately no `/autopilot` conductor —
@@ -71,6 +71,19 @@ Or push to GitHub and install anywhere (the per-environment pattern):
 /plugin install dev-flow@hant-plugins
 ```
 
+After installing, run `/reload-plugins` (or restart Claude Code) so the **agents**
+register. Commands and skills surface immediately on install; agents only after the
+reload — until then `/review` fails with "agent not found".
+
+Everything is namespaced under `dev-flow:`. The review stage involves two **different**
+names, which is easy to mix up:
+
+- **`dev-flow:review`** — the *command* you run (typed as `/review`).
+- **`dev-flow:code-reviewer`** — the read-only *agent* that command dispatches.
+
+You only ever type `/review`; the `code-reviewer` agent name surfaces only if you
+dispatch it directly as a subagent.
+
 ## Project setup (optional)
 
 Nothing needs to be copied into your projects — the commands, reviewer, and
@@ -84,9 +97,12 @@ shipped context lives in the `test-policy` skill instead.)
 
 1. Replace `YOUR_GITHUB_USERNAME` in `.claude-plugin/plugin.json` and
    `.claude-plugin/marketplace.json`.
-2. Run `claude plugin validate .` (marketplace) and `claude plugin validate ./`
-   (plugin) to check schema and command/agent frontmatter against your Claude Code
-   version.
+2. Validate against your Claude Code version. Note that both `.` and `./` resolve to
+   the **marketplace** manifest, so point at the plugin manifest path explicitly to
+   validate the plugin itself:
+   - `claude plugin validate ./` — marketplace manifest.
+   - `claude plugin validate ./.claude-plugin/plugin.json` — plugin manifest plus
+     command/agent/skill frontmatter. Add `--strict` to fail on warnings.
 
 ## License
 
