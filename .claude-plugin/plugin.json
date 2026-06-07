@@ -1,0 +1,11 @@
+{
+  "name": "dev-flow",
+  "version": "0.1.0",
+  "description": "Lightweight, environment-agnostic dev workflow: spec → plan → build → check → review → commit. Detects the project's own tooling at runtime; never auto-commits.",
+  "author": {
+    "name": "Hant",
+    "url": "https://github.com/hangem422"
+  },
+  "repository": "https://github.com/hangem422/dev-flow",
+  "license": "MIT"
+}

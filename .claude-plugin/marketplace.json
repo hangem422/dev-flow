@@ -1,0 +1,15 @@
+{
+  "name": "hant-plugins",
+  "owner": {
+    "name": "Hant",
+    "url": "https://github.com/hangem422"
+  },
+  "description": "Hant's personal Claude Code plugins.",
+  "plugins": [
+    {
+      "name": "dev-flow",
+      "source": "./",
+      "description": "Lightweight, environment-agnostic dev workflow with a human gate before every irreversible action."
+    }
+  ]
+}
