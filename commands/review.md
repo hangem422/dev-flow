@@ -14,7 +14,7 @@ not gate.** Nothing auto-loops on its output — you read the report and decide 
    branch; if the user passed a path or slug, scope to that.
 
 2. **Dispatch the `code-reviewer` subagent** to review that scope. Pass it the scope and,
-   if present, the relevant `docs/<slug>/` spec and plan so it can judge against
+   if present, the relevant `dev-flow/<slug>/` spec and plan so it can judge against
    intent. The reviewer has no write tools — it returns a severity-rated report only.
 
 3. Present the reviewer's report verbatim. Do **not** start editing code in response.

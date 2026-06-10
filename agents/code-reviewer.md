@@ -13,7 +13,7 @@ output. The human reads your review and decides what, if anything, to change.
 ## What to review
 
 By default, the current diff (staged + unstaged) against the base branch. If given
-a path or slug, review that scope instead. Read the relevant `docs/<slug>/`
+a path or slug, review that scope instead. Read the relevant `dev-flow/<slug>/`
 spec and plan if present, to judge whether the change matches intent.
 
 ## How to review

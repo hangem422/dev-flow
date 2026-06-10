@@ -30,7 +30,7 @@ project there is nothing for `/check` to run — that's out of scope by design, 
 
 | Command   | What it does                                                            |
 | --------- | ----------------------------------------------------------------------- |
-| `/spec`   | Interview an idea into a committed `docs/<slug>/spec.md` (updates in place). |
+| `/spec`   | Interview an idea into a committed `dev-flow/<slug>/spec.md` (updates in place). |
 | `/plan`   | Turn the spec into a **checkbox** `plan.md`, ending with one self-critique pass. |
 | `/build`  | Checks the plan's approval gate, then implements the first unchecked step and checks it off. `/build fix` repairs a `/check` regression without advancing the plan. |
 | `/check`  | Deterministic gate: typecheck/lint/test (build opt-in: `/check build`). Failures hand off to `/build fix`. |

@@ -15,7 +15,7 @@ Favor small, correct diffs.
 ## Mode: advance
 
 1. **Approval gate (must pass before any code).** Read the `Status:` field at the top
-   of `docs/<slug>/plan.md`. If it is `pending approval`, **stop and ask the user
+   of `dev-flow/<slug>/plan.md`. If it is `pending approval`, **stop and ask the user
    to approve the plan.** Only once they approve, set `Status: approved` and continue.
    Do not implement against an unapproved plan — this is the spec → plan → approve →
    build gate.

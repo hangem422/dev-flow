@@ -10,11 +10,11 @@ plans only — it never writes production code.
 
 ## Process
 
-1. **Load the spec.** Read `docs/<slug>/spec.md` (resolve the slug from the
+1. **Load the spec.** Read `dev-flow/<slug>/spec.md` (resolve the slug from the
    argument, or ask). Read the relevant parts of the codebase it touches so the plan
    is grounded in what exists.
 
-2. **Write the plan** to `docs/<slug>/plan.md`. The step list MUST use
+2. **Write the plan** to `dev-flow/<slug>/plan.md`. The step list MUST use
    checkboxes so progress is recorded in the file itself (this is how `/build`
    resumes):
 
