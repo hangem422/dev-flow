@@ -1,7 +1,7 @@
 {
   "name": "dev-flow",
-  "version": "0.1.0",
-  "description": "Lightweight, environment-agnostic dev workflow: spec → plan → build → check → review → commit. Detects the project's own tooling at runtime; never auto-commits.",
+  "version": "0.2.0",
+  "description": "Lightweight JS/TS dev workflow for Claude Code: spec → plan → build → check → review → commit. Framework- and runner-agnostic — detects the project's own tooling at runtime; deterministic check gate, advisory reviewer, never auto-commits.",
   "author": {
     "name": "Hant",
     "url": "https://github.com/hangem422"

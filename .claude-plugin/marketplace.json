@@ -9,7 +9,7 @@
     {
       "name": "dev-flow",
       "source": "./",
-      "description": "Lightweight, environment-agnostic dev workflow with a human gate before every irreversible action."
+      "description": "Lightweight JS/TS dev workflow with a human gate before every irreversible action."
     }
   ]
 }
